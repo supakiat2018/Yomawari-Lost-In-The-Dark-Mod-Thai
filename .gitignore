@@ -1,0 +1,22 @@
+# Build & temporary artifacts
+build/
+ks4_orig/
+full_build/
+test_build/
+bak*/
+bak_*/
+__pycache__/
+*.pyc
+
+# Game binaries, copyrighted assets & oversized containers (>100MB GitHub limit)
+*.exe
+*.dll
+*.nltx
+*.dat
+*.ks4
+*.png
+*.jpg
+!*_verify_example.png
+*_real.otf
+*_real.ttf
+*_thai.ttf
